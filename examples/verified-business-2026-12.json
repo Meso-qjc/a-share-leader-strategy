@@ -1,0 +1,99 @@
+{
+  "checks": {
+    "2026-12-14": {
+      "人形机器人": {
+        "verified_codes": [
+          "002139",
+          "603370",
+          "603667"
+        ],
+        "published_at": "2026-12-14T16:06:19+08:00",
+        "sources": [
+          "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499096.PDF#page=18",
+          "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722313.PDF#page=1",
+          "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-25/665a83a2-12d9-43d5-a048-2769624d1286.PDF#page=9",
+          "https://static.cninfo.com.cn/finalpage/2026-08-28/1225519527.PDF#page=12"
+        ]
+      },
+      "电网设备": {
+        "verified_codes": [
+          "002112",
+          "601179",
+          "603191"
+        ],
+        "published_at": "2026-12-14T16:06:19+08:00",
+        "sources": [
+          "https://static.cninfo.com.cn/finalpage/2026-08-27/1225512008.PDF#page=11",
+          "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721399.PDF#page=1",
+          "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490377.PDF#page=12",
+          "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482387.PDF#page=9"
+        ]
+      }
+    },
+    "2026-12-15": {
+      "人形机器人": {
+        "verified_codes": [
+          "003021",
+          "603370",
+          "603728"
+        ],
+        "published_at": "2026-12-16T16:08:29+08:00",
+        "sources": [
+          "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499096.PDF#page=14",
+          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12761908&stockid=603370",
+          "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12764663&stockid=603370",
+          "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475350.PDF#page=10",
+          "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505920.PDF#page=19"
+        ]
+      },
+      "芯片概念": {
+        "verified_codes": [
+          "001212",
+          "002409",
+          "688596"
+        ],
+        "published_at": "2026-12-16T16:08:29+08:00",
+        "sources": [
+          "https://static.cninfo.com.cn/finalpage/2026-08-21/1225485447.PDF#page=10",
+          "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622658.PDF#page=1",
+          "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12764700&stockid=001212",
+          "https://static.cninfo.com.cn/finalpage/2026-08-27/1225510855.PDF#page=11",
+          "https://static.cninfo.com.cn/finalpage/2026-08-26/1225503911.PDF#page=10"
+        ]
+      }
+    },
+    "2026-12-16": {
+      "汽车芯片": {
+        "verified_codes": [
+          "600877",
+          "603160",
+          "603501"
+        ],
+        "published_at": "2026-12-17T09:12:57+08:00",
+        "sources": [
+          "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497447.PDF#page=21",
+          "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640775.PDF#page=1",
+          "https://static.cninfo.com.cn/finalpage/2026-12-11/1225718386.PDF",
+          "https://www.cfi.net.cn/p20261216001557.html",
+          "https://static.cninfo.com.cn/finalpage/2026-08-21/1225484729.PDF#page=16",
+          "https://static.cninfo.com.cn/finalpage/2026-08-25/1225498523.PDF#page=20"
+        ]
+      },
+      "人形机器人": {
+        "verified_codes": [
+          "003021",
+          "603370",
+          "603728"
+        ],
+        "published_at": "2026-12-17T09:12:57+08:00",
+        "sources": [
+          "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499096.PDF#page=14",
+          "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12764663&stockid=603370",
+          "https://static.cninfo.com.cn/finalpage/2026-08-15/1225475350.PDF#page=10",
+          "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505920.PDF#page=19"
+        ]
+      }
+    }
+  },
+  "risk_events": []
+}

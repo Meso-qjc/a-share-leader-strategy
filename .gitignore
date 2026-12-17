@@ -11,3 +11,11 @@
 !/tests/test_*.py
 !/examples/
 !/examples/README.md
+!/scripts/
+!/scripts/*.py
+!/examples/replay-input.json
+!/examples/review-checks.json
+!/docs/
+!/docs/*.md
+!/requirements-data.txt
+!/examples/verified-business-2026-12.json

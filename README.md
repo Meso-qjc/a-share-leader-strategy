@@ -1,5 +1,7 @@
 # A 股龙头策略 · 离线研究版
 
+[查看龙头策略公开模拟看板](https://leader-strategy-desk.vercel.app) · 收盘复盘、模拟持仓、历史交易、收益曲线和策略研究。
+
 用逐日行情、当时的题材成员和人工核实的业务关联，复现收盘选股、下一交易日开盘模拟成交、两仓资金管理与退出。每笔交易都能追溯到信号日、成交价、数量和费用。支持 Python 3.11 及以上，仅依赖标准库。
 
 **先试跑一次。** 在仓库根目录执行以下命令，无需行情账号、联网或安装依赖。
@@ -10,7 +12,12 @@ env PYTHONPATH=src python3 -m a_share_leader
 
 示例会买入两只虚构股票，跳过第三只。第一只先减仓，再因题材走弱清仓。第二只连续两次收盘跌破 MA17 后退出。期末现金应为 86,078.00 元，费用合计 100.00 元。示例用来验证交易流程，不能据此判断策略收益。
 
-## 换成自己的数据
+## 下载回放输入及数据脚本
+
+- [直接运行的示例 JSON](examples/replay-input.json)，含逐日行情与题材快照，全部为虚构测试数据。
+- [真实行情下载和回放输入构建脚本](scripts/prepare_replay_input.py)及[使用说明](docs/data-preparation.md)。可从本地数据源生成真实回放 JSON，并逐日增量更新。
+- [业务关联及风险核验文件结构](examples/review-checks.json)与[真实业务核验记录样例](examples/verified-business-2026-12.json)。按当时已查证资料填写。
+
 
 ```sh
 env PYTHONPATH=src python3 -m a_share_leader --example > sample.json
@@ -18,7 +25,7 @@ env PYTHONPATH=src python3 -m a_share_leader --input sample.json --json > result
 env PYTHONPATH=src python3 -m unittest discover -s tests
 ```
 
-也可在虚拟环境中执行 `python3 -m pip install .`，之后直接运行 `a-share-leader`。仓库没有外部数据下载器或下单接口。[输入格式和示例逐笔解读](examples/README.md)说明如何准备交易日、日线、题材快照、风险事件和成本。
+也可在虚拟环境中执行 `python3 -m pip install .`，之后直接运行 `a-share-leader`。仓库提供独立运行的[数据准备脚本和每日更新指南](docs/data-preparation.md)，可使用 BaoStock 下载真实日线、采集当日概念快照或导入已有研究档案。[输入格式和示例逐笔解读](examples/README.md)说明如何准备交易日、日线、题材快照、风险事件和成本。
 
 ```python
 import json

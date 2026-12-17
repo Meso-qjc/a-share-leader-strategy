@@ -1,0 +1,1772 @@
+{
+  "rows": {
+    "2024-05-06": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-07": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-08": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-09": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-10": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-13": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-14": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-15": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-16": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-17": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-20": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-21": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-22": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-23": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-24": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-27": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-28": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-29": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-30": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-05-31": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-03": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-04": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-05": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-06": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-07": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-11": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-12": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-13": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-14": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-17": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-18": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-19": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-20": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-21": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-24": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-25": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-26": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-27": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-06-28": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-07-01": {
+      "605991": {
+        "name": "样例甲",
+        "open": 10,
+        "close": 11,
+        "high": 11,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 250000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 10,
+        "close": 12,
+        "high": 12,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 250000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 10,
+        "high": 10,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 250000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-07-02": {
+      "605991": {
+        "name": "样例甲",
+        "open": 11,
+        "close": 12.1,
+        "high": 12.1,
+        "low": 10.95,
+        "preclose": 11,
+        "volume": 250000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 12,
+        "close": 14.4,
+        "high": 14.4,
+        "low": 11.95,
+        "preclose": 12,
+        "volume": 250000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 10,
+        "close": 11,
+        "high": 11,
+        "low": 9.95,
+        "preclose": 10,
+        "volume": 250000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-07-03": {
+      "605991": {
+        "name": "样例甲",
+        "open": 12,
+        "close": 13,
+        "high": 13,
+        "low": 11.95,
+        "preclose": 12.1,
+        "volume": 250000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 14.44,
+        "close": 15.55,
+        "high": 15.55,
+        "low": 14.39,
+        "preclose": 14.4,
+        "volume": 250000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 11,
+        "close": 12.1,
+        "high": 12.1,
+        "low": 10.95,
+        "preclose": 11,
+        "volume": 250000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-07-04": {
+      "605991": {
+        "name": "样例甲",
+        "open": 13,
+        "close": 13.5,
+        "high": 13.5,
+        "low": 12.95,
+        "preclose": 13,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 15,
+        "close": 13.5,
+        "high": 15,
+        "low": 13.45,
+        "preclose": 15.55,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 12.1,
+        "close": 12,
+        "high": 12.1,
+        "low": 11.95,
+        "preclose": 12.1,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-07-05": {
+      "605991": {
+        "name": "样例甲",
+        "open": 13.5,
+        "close": 13.8,
+        "high": 13.8,
+        "low": 13.45,
+        "preclose": 13.5,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 13.4,
+        "close": 11.2,
+        "high": 13.4,
+        "low": 11.15,
+        "preclose": 13.5,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 12,
+        "close": 11.9,
+        "high": 12,
+        "low": 11.85,
+        "preclose": 12,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-07-08": {
+      "605991": {
+        "name": "样例甲",
+        "open": 13.7,
+        "close": 13.2,
+        "high": 13.7,
+        "low": 13.15,
+        "preclose": 13.8,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 11,
+        "close": 9.5,
+        "high": 11,
+        "low": 9.45,
+        "preclose": 11.2,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 11.9,
+        "close": 11.85,
+        "high": 11.9,
+        "low": 11.8,
+        "preclose": 11.9,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-07-09": {
+      "605991": {
+        "name": "样例甲",
+        "open": 13,
+        "close": 13.1,
+        "high": 13.1,
+        "low": 12.95,
+        "preclose": 13.2,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 9.5,
+        "close": 9.25,
+        "high": 9.5,
+        "low": 9.2,
+        "preclose": 9.5,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 11.85,
+        "close": 11.8,
+        "high": 11.85,
+        "low": 11.75,
+        "preclose": 11.85,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    },
+    "2024-07-10": {
+      "605991": {
+        "name": "样例甲",
+        "open": 13.2,
+        "close": 13.2,
+        "high": 13.2,
+        "low": 13.15,
+        "preclose": 13.1,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "301991": {
+        "name": "样例乙",
+        "open": 9.1,
+        "close": 9.2,
+        "high": 9.2,
+        "low": 9.05,
+        "preclose": 9.25,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      },
+      "605992": {
+        "name": "样例丙",
+        "open": 11.8,
+        "close": 11.8,
+        "high": 11.8,
+        "low": 11.75,
+        "preclose": 11.8,
+        "volume": 100000,
+        "st": false,
+        "tradable": true
+      }
+    }
+  },
+  "pools": {
+    "2024-07-02": [
+      {
+        "name": "合成题材",
+        "members": [
+          "605991",
+          "301991",
+          "605992"
+        ],
+        "count": 3,
+        "complete": true,
+        "verified_codes": [
+          "605991",
+          "301991",
+          "605992"
+        ]
+      }
+    ],
+    "2024-07-03": [
+      {
+        "name": "合成题材",
+        "members": [
+          "605991",
+          "301991",
+          "605992"
+        ],
+        "count": 3,
+        "complete": true,
+        "verified_codes": [
+          "605991",
+          "301991",
+          "605992"
+        ]
+      }
+    ],
+    "2024-07-04": [
+      {
+        "name": "合成题材",
+        "members": [
+          "605991",
+          "301991",
+          "605992"
+        ],
+        "count": 3,
+        "complete": true,
+        "verified_codes": [
+          "605991",
+          "301991",
+          "605992"
+        ]
+      }
+    ],
+    "2024-07-05": [
+      {
+        "name": "合成题材",
+        "members": [
+          "605991",
+          "301991",
+          "605992"
+        ],
+        "count": 3,
+        "complete": true,
+        "verified_codes": [
+          "605991",
+          "301991",
+          "605992"
+        ]
+      }
+    ],
+    "2024-07-08": [
+      {
+        "name": "合成题材",
+        "members": [
+          "605991",
+          "301991",
+          "605992"
+        ],
+        "count": 3,
+        "complete": true,
+        "verified_codes": [
+          "605991",
+          "301991",
+          "605992"
+        ]
+      }
+    ],
+    "2024-07-09": [
+      {
+        "name": "合成题材",
+        "members": [
+          "605991",
+          "301991",
+          "605992"
+        ],
+        "count": 3,
+        "complete": true,
+        "verified_codes": [
+          "605991",
+          "301991",
+          "605992"
+        ]
+      }
+    ],
+    "2024-07-10": [
+      {
+        "name": "合成题材",
+        "members": [
+          "605991",
+          "301991",
+          "605992"
+        ],
+        "count": 3,
+        "complete": true,
+        "verified_codes": [
+          "605991",
+          "301991",
+          "605992"
+        ]
+      }
+    ]
+  },
+  "initial_capital": 100000,
+  "risk_events": []
+}

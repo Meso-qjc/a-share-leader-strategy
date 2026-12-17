@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a-share-leader-strategy"
+version = "0.1.0"
+description = "Offline A-share leader screening and two-position paper trading with next-open execution"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Meso-qjc"}]
+dependencies = []
+
+[project.scripts]
+a-share-leader = "a_share_leader.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["a_share_leader"]

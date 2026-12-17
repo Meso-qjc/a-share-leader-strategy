@@ -1,0 +1,13 @@
+# Allow only the distributable package and its standalone tests and docs.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/pyproject.toml
+!/src/
+!/src/a_share_leader/
+!/src/a_share_leader/*.py
+!/tests/
+!/tests/test_*.py
+!/examples/
+!/examples/README.md

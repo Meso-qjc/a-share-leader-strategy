@@ -45,7 +45,7 @@ def _late(stamp, day, target):
     return when >= dt.datetime.fromisoformat(target + 'T09:30:00+08:00')
 
 
-def run(rows, pools, *, initial_capital=100000.0, risk_events=(), costs=None):
+def run(rows, pools, *, initial_capital=100000.0, risk_events=(), costs=None, exit_mode="ma17"):
     """Replay a complete exchange calendar supplied as string-keyed daily rows.
 
     A pool has name, members, count, complete and verified_codes. Only a
@@ -126,5 +126,6 @@ def run(rows, pools, *, initial_capital=100000.0, risk_events=(), costs=None):
             day: breadth for (day, name), (members, breadth) in snapshots.items()
             if name == rec['source_report'] and day >= rec['target_session'] and rec['code'] in members}
     result = simulate(active, recommendations, as_of=days[-1], initial_capital=initial_capital,
-                      costs=costs, start=first, risk_events=risk_events, theme_breadth=breadth_by_entry)
-    return dict(result, decisions=decisions, recommendations=recommendations)
+                      costs=costs, start=first, risk_events=risk_events, theme_breadth=breadth_by_entry,
+                      exit_mode=exit_mode)
+    return dict(result, decisions=decisions, recommendations=recommendations, exit_mode=exit_mode)

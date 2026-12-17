@@ -97,6 +97,7 @@ def main(argv=None) -> int:
     source.add_argument("--example", action="store_true", help="打印示例 JSON 输入并退出")
     source.add_argument("--input", type=Path, metavar="PATH", help="读取本地 UTF-8 JSON 文件")
     parser.add_argument("--json", action="store_true", help="打印完整 JSON 回放结果")
+    parser.add_argument("--exit-mode", choices=("ma17", "hold30"), help="MA17默认方案或不设普通止损的30%%一次清仓研究")
     args = parser.parse_args(argv)
     try:
         if args.example:
@@ -115,6 +116,8 @@ def main(argv=None) -> int:
                 payload["costs"] = costs
         else:
             payload = demo_input()
+        if args.exit_mode:
+            payload["exit_mode"] = args.exit_mode
         result = run(**payload)
         if args.json:
             print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))

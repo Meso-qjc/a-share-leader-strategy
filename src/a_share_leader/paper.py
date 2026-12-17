@@ -7,11 +7,14 @@ from .execution import (IncompleteReplayInput, ReplayCosts, ReplayPrice, _fees,
                         _fill_price, _money, is_sh_sz_a_share, security)
 from .exit_audit import post_sale_audit
 from .tail_exit import TAIL_EXIT_REASON, observe_tail, reaches_first_target
+from .hold30 import reaches_hold30, REASON as HOLD30_REASON, DETAIL as HOLD30_DETAIL
 
 
 def simulate(rows, recommendations, *, as_of, initial_capital=100000.0, sleeve_count=2, costs=None,
-             risk_events=(), theme_breadth=None, start=None):
+             risk_events=(), theme_breadth=None, start=None, exit_mode="ma17"):
     """Completed-close signals, next-session open proxy, two fixed cash sleeves."""
+    if exit_mode not in {"ma17", "hold30"}:
+        raise ValueError("Unknown exit mode")
     costs = costs or ReplayCosts()
     if initial_capital <= 0 or sleeve_count < 1:
         raise ValueError('Positive capital and sleeve count required')
@@ -175,19 +178,23 @@ def simulate(rows, recommendations, *, as_of, initial_capital=100000.0, sleeve_c
                 if not f:
                     raise IncompleteReplayInput(f'{day} {code}: MA17 history unavailable')
                 p['ma17'] = f['ma17']
-                if f['twice'] and not p['exit_pending']:
-                    p['exit_pending'] = {'signal_date': day, 'reason': 'ma17_two_closes', 'detail': '连续两个完成收盘低于各自MA17，下一可卖开盘退出剩余仓位'}
-                rate = .2 if code.startswith(('30', '688')) else .1
-                if not p['sold'] and not p['target_sold'] and not p['exit_pending'] and reaches_first_target(
-                        r['close'], p['entry_price'], rate):
-                    p['target_sold'] = p['initial_quantity'] // 4
-                    p['partial_signal'] = {
-                        'signal_date': day, 'reason': 'profit_partial',
-                        'detail': f'收盘涨幅达到{rate:.0%}，按原始股数25%取合法卖出数量'}
-                    minimum = 200 if code.startswith('688') else 100
-                    if p['target_sold'] < minimum:
-                        p['partial_signal']['detail'] += '，不足最小数量，等待全退'
-            if theme_breadth is not None:
+                if exit_mode == "hold30":
+                    if not p['exit_pending'] and reaches_hold30(r['close'], p['entry_price']):
+                        p['exit_pending'] = {'signal_date': day, 'reason': HOLD30_REASON, 'detail': HOLD30_DETAIL}
+                else:
+                    if f['twice'] and not p['exit_pending']:
+                        p['exit_pending'] = {'signal_date': day, 'reason': 'ma17_two_closes', 'detail': '连续两个完成收盘低于各自MA17，下一可卖开盘退出剩余仓位'}
+                    rate = .2 if code.startswith(('30', '688')) else .1
+                    if not p['sold'] and not p['target_sold'] and not p['exit_pending'] and reaches_first_target(
+                            r['close'], p['entry_price'], rate):
+                        p['target_sold'] = p['initial_quantity'] // 4
+                        p['partial_signal'] = {
+                            'signal_date': day, 'reason': 'profit_partial',
+                            'detail': f'收盘涨幅达到{rate:.0%}，按原始股数25%取合法卖出数量'}
+                        minimum = 200 if code.startswith('688') else 100
+                        if p['target_sold'] < minimum:
+                            p['partial_signal']['detail'] += '，不足最小数量，等待全退'
+            if exit_mode == "ma17" and theme_breadth is not None:
                 watch, review = observe_tail(p, day, r, theme_breadth.get(p['id'], {}).get(day), watches.pop(p['id'], None))
                 if watch:
                     watches[p['id']] = watch

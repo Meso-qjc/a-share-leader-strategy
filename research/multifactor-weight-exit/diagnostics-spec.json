@@ -1,0 +1,10 @@
+{
+  "status": "post-primary-run descriptive diagnostics, not parameter selection",
+  "reason": "risk cap concentrates entry budgets near 10%; add constant 10% exposure comparison and a disjoint earlier historical proxy slice",
+  "fixed_budget": 0.1,
+  "fixed_profiles": ["full30", "atrstop30", "atrstophalf30", "atrstop2r"],
+  "older_proxy": ["2026-07-15", "2026-08-07"],
+  "older_proxy_signal_dates": ["2026-07-14", "2026-08-07"],
+  "older_proxy_arms": "all original predeclared arms and fixed10 controls; no changes to signals/factor parameters",
+  "limitations": "older archived proxy dates were not part of the previous weighting windows; not established as independent unseen sample; any corporate action data gaps reported"
+}

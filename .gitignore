@@ -27,3 +27,12 @@
 !/research/multifactor-weight-exit/diagnostics.py
 !/research/multifactor-weight-exit/spec.json
 !/research/multifactor-weight-exit/diagnostics-spec.json
+!/research/context-followthrough/
+!/research/context-followthrough/README.md
+!/research/context-followthrough/replay.py
+!/research/context-followthrough/spec.json
+!/research/context-followthrough/band-spec.json
+!/research/context-followthrough/run_band_targets.py
+!/research/context-followthrough/check_exits.py
+!/research/context-followthrough/forward-plan.json
+!/research/context-followthrough/run_forward.py

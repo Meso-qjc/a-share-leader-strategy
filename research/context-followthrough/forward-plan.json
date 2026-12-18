@@ -1,0 +1,15 @@
+{
+  "frozen_on": "2026-12-18",
+  "first_signal_session": "2026-12-21",
+  "status": "Prospective research plan only; frozen after historical results; no new observations or live adoption yet.",
+  "samples": "Only archived official conditional recommendations published before the intended trading open after the first signal session. Preserve missing-data status. No historical backfill of new candidate signals, no industry proxy substituting for point-in-time concept evidence.",
+  "arms": [
+    ["fixed10", "full30"],
+    ["fixed10", "protect30"],
+    ["context", "full30"],
+    ["context", "oneband"]
+  ],
+  "why": "Fixed small allocation control; isolated profit-protection hypothesis with same budget; sizing-only comparison; dynamic sizing plus one-band alternative which improved proxy win rate but weakened formal sample. These are competing hypotheses, not a selected winner.",
+  "execution": "Initial 100000 CNY each arm; at most five stocks, prior ranking, 20% cash reserve, 10%-50% per entry, prior confirmed risk and MA17 rule; no same-open sell proceeds; exact publication only and quantity prelocked from the signal-date upper limit. All arms compared with matching independent 50000 CNY tickets as well.",
+  "evaluation": "Track daily marked equity including all open losses, total fees, maximum drawdown, closed winning count, all marked positive count, exposure and individual paired differences. Review the first two complete months and continue if fewer than 30 commonly filled recommendations have usable outcomes. Report sample size and uncertainty; no selection or recalibration based on interim observed gains. A short positive interval is not sufficient to establish stable performance."
+}

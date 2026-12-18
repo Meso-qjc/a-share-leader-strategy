@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-18",
+  "purpose": "Exploratory market-context weighting and leader follow-through exits; no threshold search or retrospective choice of winning arm.",
+  "capital": 100000,
+  "max_positions": 5,
+  "cash_reserve_fraction": 0.2,
+  "sizing": {
+    "fixed10": 0.1,
+    "fixed20": 0.2,
+    "fixed30": 0.3,
+    "fixed50": 0.5,
+    "market_heat": "0.10 + 0.40 * H * B; H prior theme heat, B same signal session eligible market advancing share (0-1)",
+    "context": "0.10 + 0.40 * H * B * min(1, 2ATR14 / max(2ATR14, positive distance to MA17)); distance and ATR scaled by signal close"
+  },
+  "arms": [
+    ["fixed10", "full30"],
+    ["fixed20", "full30"],
+    ["fixed30", "full30"],
+    ["heat", "full30"],
+    ["market_heat", "full30"],
+    ["context", "full30"],
+    ["context", "atrstop30"],
+    ["context", "fail30"],
+    ["context", "protect30"],
+    ["context", "failprotect30"],
+    ["fixed20", "failprotect30"]
+  ],
+  "exits": {
+    "baseline": "Prior MA17 two completed trading closes and confirmed risk; strict +30% close full exit; next available normal open.",
+    "atrstop30": "Prior research initial 2 signal-day ATR14 stop, with baseline exits.",
+    "fail30": "Baseline plus after at least 5 valid holding closes including purchase day, if best completed close since entry remains below half the security's daily limit percentage, last two valid closes are below entry basis, and latest close is below MA10, schedule full exit. Once best close reaches half a limit, early failure exit is disabled permanently.",
+    "protect30": "Baseline plus once best completed close reaches one daily limit percentage (10%/20%), two consecutive valid closes below half a daily limit profit (5%/10%) schedule full exit. Counter resets if the closing profit recovers. No sale on activation alone.",
+    "failprotect30": "Union of fail30 and protect30; full exit priority remains with confirmed risk/MA17/30% target. All extra thresholds on adjusted entry basis; take-profit and existing ATR comparator retain original baseline convention. No new intraday execution assumptions."
+  },
+  "windows": {
+    "proxy_prior": ["2026-07-15", "2026-08-07"],
+    "proxy": ["2026-08-10", "2026-11-06"],
+    "proxy_early": ["2026-08-10", "2026-09-30"],
+    "proxy_late": ["2026-10-08", "2026-11-06"],
+    "formal": ["2026-10-21", "2026-12-18"],
+    "formal_previous": ["2026-10-21", "2026-12-17"],
+    "formal_early": ["2026-10-21", "2026-11-17"],
+    "formal_late": ["2026-11-18", "2026-12-18"]
+  },
+  "market_input": "Proxy: frozen daily SH/SZ eligible tradable universe; formal: contemporaneous archived completed daily quote directory; explicitly record field and directory coverage, duplicates and missing quotes. Require at least 99% eligible directory quotation coverage for formal market measurement, use valid quoted active members as denominator. No market breadth threshold rejecting or forcing exit of a stock. Missing required research factors excluded from all matched comparisons.",
+  "validation": "Same entry list, ranking, budget rules, no same-open reuse; all arms on all windows; fixed equal 50k tickets for exit isolation; formal actual published timestamp only plus locked-quantity and double-slippage sensitivity; verify ledger and past-prefix invariance. Historical price and concept inputs are previously observed; 12/18 is additional historical day, not blind validation. Record all marked winners and realized wins, including open losses. Freeze these hypotheses and collect new prospective candidates from next trading session; no real account or stable model change."
+}

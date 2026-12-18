@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-18",
+  "inherits": "spec.json",
+  "status": "Secondary exploratory hypothesis, fixed after observing primary round, before its own calculation; not an independent confirmation.",
+  "hypothesis": "Measure whether clearing at one or two security-specific daily limit percentages reduces profit giveback while retaining meaningful gains. No grid or numerical optimization.",
+  "exits": {
+    "oneband": "Completed close reaches one daily limit percentage (10% or 20%) above the actual adjusted entry basis; next normally sellable open full exit. Two MA17 closes and confirmed risk retain priority.",
+    "twoband": "Same, with two daily limit percentages (20% or 40%).",
+    "full30": "Original strict >30% full exit compared with the unadjusted entry price; MA17 and risk priority preserved."
+  },
+  "arms": [
+    ["fixed10", "full30"],
+    ["fixed10", "oneband"],
+    ["fixed10", "twoband"],
+    ["context", "full30"],
+    ["context", "oneband"],
+    ["context", "twoband"]
+  ],
+  "validation": "Reuse all price, candidate, factor, interval, strict publication and execution stress checks. Same-buy-point tickets record closed and all marked gains. Existing historical observations are exploratory, with no new holdout; do not choose an official rule by ranking the results."
+}

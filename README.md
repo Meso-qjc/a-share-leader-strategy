@@ -4,6 +4,12 @@
 
 [策略研究迭代日志](docs/research-log.md) · 每轮规则试验、回测对比及采用状态；正式模型按明确批准的版本发布。
 
+## 版本与研究分支
+
+`main` 为稳定主分支，当前稳定策略为 v0.3.0。模型发布提交为 [16357ba](https://github.com/Meso-qjc/a-share-leader-strategy/commit/16357ba81c2b9b46511de96c38b52822618ed361)。后续试验在独立的 `research/<主题>` 分支中开发、回测并更新该分支的研究日志。用户审核 Pull Request 并明确同意后，才合并及发布下一稳定版本。
+
+[查看研究分支](https://github.com/Meso-qjc/a-share-leader-strategy/branches) · [分支维护约定](AGENTS.md)
+
 用逐日行情、当时的题材成员和人工核实的业务关联，复现收盘选股、下一交易日开盘模拟成交、两仓资金管理与退出。每笔交易都能追溯到信号日、成交价、数量和费用。支持 Python 3.11 及以上，仅依赖标准库。
 
 **先试跑一次。** 在仓库根目录执行以下命令，无需行情账号、联网或安装依赖。

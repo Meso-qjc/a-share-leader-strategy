@@ -20,3 +20,15 @@
 !/docs/*.md
 !/requirements-data.txt
 !/examples/verified-business-2026-12.json
+!/data/
+!/data/historical-replay/
+!/data/historical-replay/README.md
+!/data/historical-replay/calendar.json
+!/data/historical-replay/manifest.json
+!/data/historical-replay/recommendations.json
+!/data/historical-replay/verified-business.json
+!/data/historical-replay/verified-theme-breadth.json
+!/data/historical-replay/topic-audits.json
+!/data/historical-replay/paper-simulation.json
+!/data/historical-replay/multifactor-simulated-trades.csv
+!/data/historical-replay/validation.json

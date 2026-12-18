@@ -1,0 +1,54 @@
+{
+  "full_market_local": {
+    "status": "complete",
+    "as_of": "2026-12-17",
+    "total_assets": 59930.48,
+    "return_pct": -40.069520000000004,
+    "metrics": {
+      "wins": 0,
+      "closed": 4,
+      "win_rate_pct": 0.0,
+      "max_drawdown_pct": -44.33463499489093
+    },
+    "simulated_buys": 6,
+    "decision_days": 43,
+    "computed_candidates": 17,
+    "all_pools_coverage_complete_days": 0
+  },
+  "fixed_recommendations_actual_publication": {
+    "status": "complete",
+    "as_of": "2026-12-17",
+    "total_assets": 65819.58,
+    "return_pct": -34.18042,
+    "metrics": {
+      "wins": 0,
+      "closed": 4,
+      "win_rate_pct": 0.0,
+      "max_drawdown_pct": -44.33463499489093
+    },
+    "simulated_buys": 6,
+    "excluded_missing_actual_publication": 6
+  },
+  "fixed_recommendations_legacy_proxy": {
+    "status": "complete",
+    "as_of": "2026-12-17",
+    "total_assets": 89711.6,
+    "return_pct": -10.288399999999994,
+    "metrics": {
+      "wins": 2,
+      "closed": 5,
+      "win_rate_pct": 40.0,
+      "max_drawdown_pct": -38.57825691437835
+    },
+    "simulated_buys": 7,
+    "excluded_missing_actual_publication": 0
+  },
+  "baostock_single_day_download": {
+    "date": "2026-12-17",
+    "eligible_rows": 5222,
+    "status": "verified"
+  },
+  "multifactor_trade_rows": 383,
+  "existing_unit_tests_passed": 51,
+  "unit_tests_passed": 53
+}

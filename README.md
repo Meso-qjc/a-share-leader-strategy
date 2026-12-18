@@ -10,6 +10,8 @@
 
 [查看研究分支](https://github.com/Meso-qjc/a-share-leader-strategy/branches) · [分支维护约定](AGENTS.md)
 
+**当前研究分支 `research/multifactor-weight-exit`。** [多因子仓位和 ATR 退出试验](research/multifactor-weight-exit/README.md) 保存本地历史回测的实际研究配置和代码。该分支处于研究状态，待用户确认是否将指定功能合并至稳定主分支。
+
 用逐日行情、当时的题材成员和人工核实的业务关联，复现收盘选股、下一交易日开盘模拟成交、两仓资金管理与退出。每笔交易都能追溯到信号日、成交价、数量和费用。支持 Python 3.11 及以上，仅依赖标准库。
 
 **先试跑一次。** 在仓库根目录执行以下命令，无需行情账号、联网或安装依赖。

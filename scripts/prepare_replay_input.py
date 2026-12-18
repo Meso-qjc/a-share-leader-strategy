@@ -94,6 +94,10 @@ def read_pools(directory, start, end, themes):
         if not start <= day <= end:
             continue
         doc = load(path)
+        if not doc.get("captured_at"):
+            # Older archives may preserve the calendar date but lack a
+            # timestamp independently confirming a completed close.
+            continue
         stamp = dt.datetime.fromisoformat(doc["captured_at"])
         if stamp.tzinfo is None:
             continue
@@ -300,7 +304,7 @@ def download_rows(start, end, codes, cache):
             values = {}
             for row in doc["bars"]:
                 code = row["code"].split(".")[-1]
-                if code in codes:
+                if (codes is None and eligible(code)) or (codes is not None and code in codes):
                     value = bulk_row(row, doc["names"])
                     if value:
                         values[code] = value

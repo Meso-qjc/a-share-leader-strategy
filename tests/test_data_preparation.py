@@ -58,9 +58,13 @@ class DataPreparationTests(unittest.TestCase):
             late = snapshot("2024-07-03", ["605991", "301991", "605992"])
             late["captured_at"] = "2024-07-04T16:00:00+08:00"
             prepare.write(p / "2024-07-03-concept-members-verified.json", late)
-            data = prepare.read_pools(p, day, "2024-07-03", None)
+            legacy = snapshot("2024-07-04", ["605991", "301991", "605992"])
+            legacy.pop("captured_at")
+            prepare.write(p / "2024-07-04-concept-members-verified.json", legacy)
+            data = prepare.read_pools(p, day, "2024-07-04", None)
             self.assertFalse(data[day][0]["complete"])
             self.assertNotIn("2024-07-03", data)
+            self.assertNotIn("2024-07-04", data)
 
     def test_bulk_and_price_validation(self):
         r = {"date": "2024-07-02", "code": "sh.605991", "adjustflag": "3",

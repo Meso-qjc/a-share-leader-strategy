@@ -15,7 +15,7 @@ class Hold30Tests(unittest.TestCase):
 
     def test_no_ma_or_partial_sell_and_losses_marked(self):
         payload = demo_input()
-        old = run(**payload)
+        old = run(**payload,exit_mode="ma17")
         result = run(**payload, exit_mode="hold30")
         self.assertEqual(result["decisions"], old["decisions"])
         self.assertEqual([x for x in result["execution_log"] if x["action"] == "sell"], [])
@@ -25,7 +25,7 @@ class Hold30Tests(unittest.TestCase):
 
     def test_full_exit_next_open_even_when_threshold_on_limit(self):
         data=demo_input()
-        baseline=run(**data)
+        baseline=run(**data,exit_mode="ma17")
         rec=next(x for x in baseline["recommendations"] if x["code"]=="605991")
         rows=copy.deepcopy(data["rows"]); dates=sorted(rows)
         first=dates.index(rec["target_session"])

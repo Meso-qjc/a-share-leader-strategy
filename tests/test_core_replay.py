@@ -3,10 +3,15 @@
 import copy
 import unittest
 
-from a_share_leader import IncompleteReplayInput, run
+from a_share_leader import IncompleteReplayInput, run as run_strategy
 from a_share_leader.cli import demo_input
 from a_share_leader.execution import ReplayCosts, _fees
 from a_share_leader.tail_exit import Breadth, observe_tail, reaches_first_target
+
+
+def run(*args, **kwargs):
+    # Preserve the original v0.3.0 execution regression suite in legacy mode.
+    return run_strategy(*args, exit_mode='ma17', **kwargs)
 
 
 class ReplayTests(unittest.TestCase):

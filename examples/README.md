@@ -8,7 +8,11 @@ env PYTHONPATH=src python3 -m a_share_leader --example > sample.json
 env PYTHONPATH=src python3 -m a_share_leader --input sample.json --json > result.json
 ```
 
-## 样例中发生了什么
+## 默认第四版样例
+
+买入3只虚构股票，乙触发初始2ATR退出，期末2只持仓，资产100,187.58元。下面为旧版 `--exit-mode ma17` 的逐笔对照。
+
+## 第三版样例中发生了什么
 
 | 模拟日期 | 预期行为 |
 | --- | --- |

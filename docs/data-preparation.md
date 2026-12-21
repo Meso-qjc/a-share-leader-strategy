@@ -4,7 +4,7 @@
 
 ## 直接运行
 
-仓库内的 `examples/replay-input.json` 是可以直接交给 `--input` 的完整虚构回放数据。它覆盖分批止盈、题材退潮清仓、MA17 退出和两仓占用。
+仓库内的 `examples/replay-input.json` 是可以直接交给 `--input` 的完整虚构回放数据。它覆盖第四版风险仓位、ATR及MA17退出检查；使用 `--exit-mode ma17` 可复现旧版分批、题材退潮和两仓占用。
 
 ```sh
 env PYTHONPATH=src python3 -m a_share_leader --input examples/replay-input.json --json > result.json

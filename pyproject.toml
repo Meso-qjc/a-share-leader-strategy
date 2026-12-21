@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "a-share-leader-strategy"
-version = "0.3.0"
-description = "Offline A-share leader screening and two-position paper trading with next-open execution"
+version = "0.4.0"
+description = "Offline A-share leader screening with risk-weighted five-position paper trading and next-open execution"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"

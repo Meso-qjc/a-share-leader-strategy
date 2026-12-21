@@ -19,8 +19,8 @@ class DemoTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             source = Path(tmp) / "example.json"
             source.write_text(self.invoke("--example"), encoding="utf-8")
-            data = json.loads(self.invoke("--input", str(source), "--json"))
-        self.assertEqual(data, json.loads(self.invoke("--json")))
+            data = json.loads(self.invoke("--input", str(source), "--exit-mode", "ma17", "--json"))
+        self.assertEqual(data, json.loads(self.invoke("--exit-mode", "ma17", "--json")))
         fills = data["execution_log"]
         self.assertEqual({e["date"] for e in fills if e["action"] == "buy"}, {"2024-07-03"})
         self.assertEqual(
@@ -35,7 +35,7 @@ class DemoTests(unittest.TestCase):
         self.assertEqual(data["open_positions"], [])
 
     def test_statistics_count_round_trips_and_mark_open_positions(self):
-        data = json.loads(self.invoke("--json"))
+        data = json.loads(self.invoke("--exit-mode", "ma17", "--json"))
         metrics = data["metrics"]
         self.assertEqual((metrics["wins"], metrics["closed"], metrics["win_rate_pct"]), (1, 2, 50))
         values = [data["initial_capital"]] + [x["equity"] for x in data["equity"]]
@@ -48,7 +48,7 @@ class DemoTests(unittest.TestCase):
         data = demo_input()
         for key in ("rows", "pools"):
             data[key] = {d: r for d, r in data[key].items() if d <= "2024-07-05"}
-        account = run(**data)
+        account = run(**data, exit_mode="ma17")
         self.assertTrue(any(e["action"] == "sell" for e in account["execution_log"]))
         self.assertIsNone(account["metrics"]["win_rate_pct"])
         self.assertEqual(account["metrics"]["closed"], 0)
@@ -56,8 +56,8 @@ class DemoTests(unittest.TestCase):
     def test_default_is_clearly_a_simulation(self):
         summary = self.invoke()
         self.assertIn("虚构示例", summary)
-        self.assertIn("跳过  样例丙", summary)
-        self.assertIn("86,078.00", summary)
+        self.assertIn("第四版综合风险目标仓位", json.dumps(json.loads(self.invoke("--json")), ensure_ascii=False))
+        self.assertIn("100,187.58", summary)
 
     def test_incomplete_pool_is_reported(self):
         data = json.loads(self.invoke("--example"))
@@ -73,7 +73,7 @@ class DemoTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             source = Path(tmp) / "higher-costs.json"
             source.write_text(json.dumps(data), encoding="utf-8")
-            result = json.loads(self.invoke("--input", str(source), "--json"))
+            result = json.loads(self.invoke("--input", str(source), "--exit-mode", "ma17", "--json"))
         self.assertEqual(result["cost_assumptions"]["slippage_rate"], 0.002)
         self.assertLess(result["total_assets"], 86078)
 

@@ -97,7 +97,9 @@ def main(argv=None) -> int:
     source.add_argument("--example", action="store_true", help="打印示例 JSON 输入并退出")
     source.add_argument("--input", type=Path, metavar="PATH", help="读取本地 UTF-8 JSON 文件")
     parser.add_argument("--json", action="store_true", help="打印完整 JSON 回放结果")
-    parser.add_argument("--exit-mode", choices=("ma17", "hold30"), help="MA17默认方案或不设普通止损的30%%一次清仓研究")
+    parser.add_argument("--exit-mode", choices=("v4", "ma17", "hold30"), help="默认第四版；ma17及hold30保留为旧回放选项")
+    parser.add_argument("--require-actual-publication", action="store_true", help="第四版仅回放有实际发布时间且在目标开盘前发布的信号")
+    parser.add_argument("--locked-quantity", action="store_true", help="第四版以信号收盘的下一日涨停参考价事前锁量")
     args = parser.parse_args(argv)
     try:
         if args.example:
@@ -118,6 +120,10 @@ def main(argv=None) -> int:
             payload = demo_input()
         if args.exit_mode:
             payload["exit_mode"] = args.exit_mode
+        if args.require_actual_publication:
+            payload["require_actual_publication"] = True
+        if args.locked_quantity:
+            payload["locked_quantity"] = True
         result = run(**payload)
         if args.json:
             print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))

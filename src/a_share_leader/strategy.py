@@ -9,6 +9,7 @@ from .execution import IncompleteReplayInput, ReplayCosts
 from .paper import simulate
 from .selection import _eligible, append_completed, choose, screen
 from .tail_exit import Breadth
+from .v4 import heat_profile, simulate_v4
 
 
 def _positive(value):
@@ -45,7 +46,7 @@ def _late(stamp, day, target):
     return when >= dt.datetime.fromisoformat(target + 'T09:30:00+08:00')
 
 
-def run(rows, pools, *, initial_capital=100000.0, risk_events=(), costs=None, exit_mode="ma17"):
+def run(rows, pools, *, initial_capital=100000.0, risk_events=(), costs=None, exit_mode="v4", require_actual_publication=False, locked_quantity=False):
     """Replay a complete exchange calendar supplied as string-keyed daily rows.
 
     A pool has name, members, count, complete and verified_codes. Only a
@@ -112,12 +113,18 @@ def run(rows, pools, *, initial_capital=100000.0, risk_events=(), costs=None, ex
                 for rank, pick in enumerate(picks, 1):
                     code = pick['code']
                     late = _late(pick['published_at'], day, target)
-                    if not late:
+                    if not late and (not require_actual_publication or pick['published_at']):
                         prior.add(code)
-                    recommendations.append(dict(
+                    rec = dict(
                         id=f'{day}-{code}', code=code, name=pick['name'], rank=rank,
                         signal_date=day, target_session=target, source_report=pick['pool'],
-                        publication_too_late=late))
+                        publication_too_late=late)
+                    if exit_mode == 'v4':
+                        support = next(a for a in audits if a['name'] == pick['pool'])
+                        heat = heat_profile(support['up']/support['valid'], support['valid'],
+                                            len(support['strong']) - int(code in support['strong']))
+                        rec.update(explicit_publication=pick['published_at'], heat=heat)
+                    recommendations.append(rec)
         previous = day
 
     breadth_by_entry = {}
@@ -125,7 +132,16 @@ def run(rows, pools, *, initial_capital=100000.0, risk_events=(), costs=None, ex
         breadth_by_entry[rec['id']] = {
             day: breadth for (day, name), (members, breadth) in snapshots.items()
             if name == rec['source_report'] and day >= rec['target_session'] and rec['code'] in members}
-    result = simulate(active, recommendations, as_of=days[-1], initial_capital=initial_capital,
-                      costs=costs, start=first, risk_events=risk_events, theme_breadth=breadth_by_entry,
-                      exit_mode=exit_mode)
+    if exit_mode == 'v4':
+        result = simulate_v4(active, recommendations, as_of=days[-1], initial_capital=initial_capital,
+                             costs=costs, start=first, risk_events=risk_events,
+                             exact_publication=require_actual_publication, locked=locked_quantity)
+        for rec in recommendations:
+            rec['v4_factors'] = result['signal_factors'].get(rec['id'])
+    else:
+        if require_actual_publication or locked_quantity:
+            raise ValueError('实际发布时间及事前锁量选项只用于第四版')
+        result = simulate(active, recommendations, as_of=days[-1], initial_capital=initial_capital,
+                          costs=costs, start=first, risk_events=risk_events, theme_breadth=breadth_by_entry,
+                          exit_mode=exit_mode)
     return dict(result, decisions=decisions, recommendations=recommendations, exit_mode=exit_mode)

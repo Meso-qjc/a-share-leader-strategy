@@ -1,0 +1,112 @@
+{
+  "source": "https://github.com/tycallen/jquant_data_sync/releases",
+  "first_release": "2026-04-24",
+  "versions": {
+    "2026-04-24": {
+      "file": "concepts-2026-04-24.csv",
+      "sha256": "407fa2a93d1bc02a80e9c154f30698404a449809f0161bc3343df89ab7b17f15",
+      "raw_rows": 495622,
+      "duplicate_rows": 417829,
+      "reversed_rows": 354665,
+      "missing_name_rows": 278,
+      "recovered_unique_names": 278,
+      "invalid_unique": 11096,
+      "overlap_rows": 0,
+      "total_concepts": 394,
+      "excluded_concepts": 78,
+      "clean_concepts": 316,
+      "clean_intervals": 53266
+    },
+    "2026-05-08": {
+      "file": "concepts-2026-05-08.csv",
+      "sha256": "efa6b74dc32e205298ea08add3d52f33f99a511b2f3e042823e684319c687e35",
+      "raw_rows": 502315,
+      "duplicate_rows": 417829,
+      "reversed_rows": 354665,
+      "missing_name_rows": 6971,
+      "recovered_unique_names": 6971,
+      "invalid_unique": 11096,
+      "overlap_rows": 0,
+      "total_concepts": 394,
+      "excluded_concepts": 78,
+      "clean_concepts": 316,
+      "clean_intervals": 58679
+    },
+    "2026-05-15": {
+      "file": "all_concepts_pit_scd.csv",
+      "sha256": "3585de63ecd7288d39ca12fc99e1c6852a4b335b2f31309831deed68181bde21",
+      "raw_rows": 505334,
+      "duplicate_rows": 417829,
+      "reversed_rows": 354665,
+      "missing_name_rows": 9990,
+      "recovered_unique_names": 9990,
+      "invalid_unique": 11096,
+      "overlap_rows": 0,
+      "total_concepts": 394,
+      "excluded_concepts": 78,
+      "clean_concepts": 316,
+      "clean_intervals": 60504
+    }
+  },
+  "common_clean_concepts": 316,
+  "clean_intervals": 53266,
+  "comparison": [
+    {
+      "date": "2023-12-18",
+      "counts": [
+        29249,
+        29249,
+        29249
+      ],
+      "first_last_symmetric_difference": 0
+    },
+    {
+      "date": "2024-06-03",
+      "counts": [
+        30273,
+        30273,
+        30273
+      ],
+      "first_last_symmetric_difference": 0
+    },
+    {
+      "date": "2024-12-18",
+      "counts": [
+        30802,
+        30802,
+        30802
+      ],
+      "first_last_symmetric_difference": 0
+    },
+    {
+      "date": "2025-06-03",
+      "counts": [
+        33142,
+        33142,
+        33142
+      ],
+      "first_last_symmetric_difference": 0
+    },
+    {
+      "date": "2025-12-18",
+      "counts": [
+        35557,
+        35557,
+        35557
+      ],
+      "first_last_symmetric_difference": 0
+    },
+    {
+      "date": "2026-04-24",
+      "counts": [
+        36789,
+        36789,
+        36789
+      ],
+      "first_last_symmetric_difference": 0
+    }
+  ],
+  "eligible_through": "2026-04-24",
+  "classification": "third-party historical concept proxy; retrospective initial history and source completeness unverified; no risk/business confirmation",
+  "latest_release_after_cutoff": "not carried forward beyond observed archive date"
+}

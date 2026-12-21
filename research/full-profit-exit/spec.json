@@ -1,0 +1,26 @@
+{
+  "research_date": "2026-12-21",
+  "cutoff": "2026-12-18",
+  "purpose": "Frozen full-liquidation alternatives for successful leader trades. No parameter search, no changes to entry, portfolio sizing formulas or MA17/confirmed-risk stops.",
+  "sizing_controls": ["fixed10", "context"],
+  "profiles": {
+    "ma17_only": "No profit target; MA17 two-close exit and confirmed risk only.",
+    "full30": "Existing strict close gain >30%; sell all at next normally sellable open.",
+    "oneband": "Prior one-band full exit at >=D (10%/20%).",
+    "twoband": "Prior two-band full exit at >=2D (20%/40%).",
+    "protect30": "Prior 30% full exit plus after best close gain >=D, two close gains below D/2.",
+    "band_unsealed": "After best close gain >=D, hold while current close is at the rounded upper limit; full exit on first completed close below upper limit, even if gain has declined.",
+    "halfband_giveback": "After best close gain >=D/2, full exit when close gain <= half the highest completed closing gain; one completed close confirmation. No ultimate fixed profit target.",
+    "band_step": "After best close gain >=D, establish profit floor D/2; after peak reaches integer k>=2 bands, floor becomes (k-1)*D. Two consecutive completed closes strictly below current floor; recover to or above floor resets count. No fixed ultimate target.",
+    "band_atr": "After best close gain >=D, monotonically raise gain floor to max(previous floor, D/2, peak closing gain - 2*current trailing 14-session simple ATR/adjusted entry basis). Two consecutive completed closes strictly below floor. No fixed ultimate target.",
+    "band_structure": "After best close gain >=D, a close strictly below prior valid trading day's adjusted low begins observation; if the next valid close strictly breaks that observation day's low, submit full exit. Otherwise reset. No fixed ultimate target.",
+    "band_distribution": "After best close gain >=D, on a completed down candle (close<open) closing below prior valid session's adjusted low with close*volume strictly exceeding all preceding five valid sessions, submit full exit. No fixed ultimate target."
+  },
+  "D": "Existing security daily band percentage, 10%/20% in eligible universe. New thresholds use dividend-bridged entry basis. Past/peak gains stored as ratios, not retroactively revalued with future information.",
+  "priority": "No change to confirmed risk or two completed closes below MA17, T+1, open fill restrictions, fees and slippage. Full exits only. Previously submitted sell remains pending if blocked. All new full-exit signals are computed on completed close; fills next normally sellable open. Previous 30% and other baseline rules reproduced unchanged.",
+  "observation": {
+    "portfolio": "Prior entire/split/early proxy windows and formal windows extending to 2026-12-18. Prior 0.2% slippage, locked quantity and actual publication timestamp checks; no same-open proceeds, maximum five stocks, 10%–50% per entry, 20% cash reserve.",
+    "matched": "Independent 50k same-entry tickets through each window cutoff; return, realized winners and all marked positive included. Also compare a fixed 20 market-session horizon incl purchase day on all eligible earlier tickets, requiring full observation; report formal actual publication subset and earlier proxy cohort separately. No forced liquidation at horizon; open positions marked close. Report group-level improvement concentration, biggest individual improvements and deteriorations.",
+    "selection": "Do not pick the highest historical return. Require consistent improvements in matched returns and all-marked win rate, and portfolio robustness with both sizing controls, before considering prospective validation. All samples previously available and overlapping; no independent prospective evidence at research freeze. Leave-one-stock-out sensitivity is descriptive, not a confidence interval. No thresholds varied after results."
+  }
+}

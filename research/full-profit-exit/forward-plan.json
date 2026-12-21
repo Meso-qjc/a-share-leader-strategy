@@ -1,0 +1,11 @@
+{
+  "frozen_on": "2026-12-21",
+  "first_signal_session": "2026-12-21",
+  "historical_cutoff": "2026-12-18",
+  "status": "Prospective comparison frozen after the historical study, before first new completed-close signal. No current-model adoption. Previous research's prospective plan remains separate.",
+  "sizing_controls": ["fixed10", "context"],
+  "profiles": ["full30", "protect30", "band_unsealed", "partial25_twoband"],
+  "purpose": "Compare early profit while a limit-up run continues, and one quarter liquidation with room for a second profit band, against the fixed 30% and previously frozen profit-protection reference. These are distinct conflicting profit hypotheses, not a historical winner selection.",
+  "execution": "Only new archived formal conditional recommendations with actual timestamp and normal opening execution. Quantity prelocked using signal-date rounded upper limit; existing fee, slippage, MA17 and risk rules, five positions and cash rules remain. Equal 50k paired tickets and both portfolio allocation controls measured.",
+  "review": "First review after two full months, continuing if fewer than 30 commonly filled tickets have complete usable observations. Report all marked outcomes, closed wins, drawdown, cost and concentration. Interim results descriptive. No monthly parameter retuning."
+}

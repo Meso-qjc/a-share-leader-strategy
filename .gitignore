@@ -36,3 +36,13 @@
 !/research/context-followthrough/check_exits.py
 !/research/context-followthrough/forward-plan.json
 !/research/context-followthrough/run_forward.py
+!/research/full-profit-exit/
+!/research/full-profit-exit/README.md
+!/research/full-profit-exit/spec.json
+!/research/full-profit-exit/tail-spec.json
+!/research/full-profit-exit/forward-plan.json
+!/research/full-profit-exit/replay.py
+!/research/full-profit-exit/run_tail.py
+!/research/full-profit-exit/check_exits.py
+!/research/full-profit-exit/diagnose_reach.py
+!/research/full-profit-exit/run_forward.py

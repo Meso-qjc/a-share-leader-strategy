@@ -1,0 +1,16 @@
+{
+  "research_date": "2026-12-21",
+  "inherits": "spec.json",
+  "status": "Second exploratory comparison frozen after reviewing the full-liquidation experiment and before running these tail-exit rules. No parameter search.",
+  "sizing_controls": ["fixed10", "context"],
+  "profiles": {
+    "full30": "Existing full30 reference.",
+    "partial25_ma17": "At completed gain >=D, sell 25% original shares once at the next normal sellable open; tail held until MA17/confirmed risk only.",
+    "partial25_twoband": "Same first 25%; at completed gain >=2D sell all even if first sale still pending (full liquidation takes priority).",
+    "partial25_protect": "Same first 25%; after first execution or documented lot-size infeasibility, two consecutive completed gain closes strictly below D/2 trigger full tail exit. At >=D/2 reset counter.",
+    "partial25_weakness": "Same first 25%; after first execution or lot-size infeasibility, full tail exit after completed gain <= D/2 or a close strictly below previous close and at or below daily high-low midpoint. No hard profit ceiling."
+  },
+  "D": "10%/20% band of the existing eligible universe, adjusted entry basis.",
+  "lot": "First partial uses floor(original quantity/4), main/ChiNext floor 100-share lots, STAR minimum 200 shares. If not feasible, explicitly record partial_unavailable and treat the one-band trigger as tail activation on the full holding. Any pending partial remains until executable; MA17, confirmed risk and two-band full exits override it. Maximum two actual sales.",
+  "validation": "Same samples and fixed 20-session ticket horizon as parent study; compare individual profit outcomes, combination path and first partial feasibility. Results are historical exploratory evidence only."
+}

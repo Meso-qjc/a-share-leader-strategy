@@ -1,0 +1,16 @@
+{
+  "research_date": "2026-12-21",
+  "historical_cutoff": "2026-12-18",
+  "purpose": "Compare author-inspired no-limit-close exit and one-session repair alternatives. New hypothesis after reading public December 15 and 17 posts; author did not define exact executable rules. No parameter search.",
+  "sizing_controls": ["fixed10", "context"],
+  "profiles": {
+    "full30": "Prior fixed 30% full exit, MA17/risk priority.",
+    "band_unsealed": "Previous research reference: only after best gain reaches 1 band, hold while sealed and exit first non-limit completed close.",
+    "all_unsealed": "Literal all-candidate comparison: from entry session onwards any completed close below rounded upper limit triggers full liquidation, irrespective of gain. No hard profit maximum.",
+    "route_unsealed": "Apply no-limit exit only to archived explicit current_limit_leader route (including overlapping routes); all other candidates retain full30 and MA17.",
+    "route_repair": "Same board-entry route, but first non-limit completed close gets one subsequent valid close to seal or, if first day closed down, recover at least pre-break close with positive daily change. If neither occurs, full exit next sellable open. After recovery without sealing, subsequent non-limit close exits until a sealed close resets the episode. Others use full30.",
+    "route_quarter": "Same board-entry route, first non-limit close schedules reduction of original quantity 25% (legal rounded lot) even if loss. After partial execution first later non-limit close triggers full exit; if first partial blocked and another non-limit close follows, full exit takes priority. If legal partial too small, full exit at first break. Others use full30."
+  },
+  "priority": "Confirmed risk and two valid closes below MA17 always full exit. Signals use only completed daily bars, next normally sellable open, T+1 and price limits. From entry close, not from future day gain. No intraday trading, forced rotation, or additional rules based on brokerage seats. No new broad-market gate. Exact entry-route identity from point-in-time archive; missing route is a study input error, never inferred later.",
+  "validation": "Same previous portfolio windows, fees and stress tests, five stocks, fixed10/context; same-buy-point 50k tickets and fixed 20-market-session cohort. All dates previously observed, partial overlapping samples, no genuinely new out-of-sample evidence. Comparison for research only; do not select by historical maximum return."
+}

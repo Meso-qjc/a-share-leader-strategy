@@ -46,3 +46,8 @@
 !/research/full-profit-exit/check_exits.py
 !/research/full-profit-exit/diagnose_reach.py
 !/research/full-profit-exit/run_forward.py
+!/research/author-break-board/
+!/research/author-break-board/README.md
+!/research/author-break-board/spec.json
+!/research/author-break-board/replay.py
+!/research/author-break-board/check_exits.py

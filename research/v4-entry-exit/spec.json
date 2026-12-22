@@ -1,0 +1,80 @@
+{
+  "frozen_at": "2026-12-22T10:24:14.862556+08:00",
+  "development_folds": [
+    "2024-07-01",
+    "2024-10-01",
+    "2025-01-01"
+  ],
+  "evaluation_folds": [
+    "2025-04-01",
+    "2025-07-01",
+    "2025-10-01",
+    "2026-01-01"
+  ],
+  "context": "Previously viewed seven-quarter aggregate results. Detailed loss diagnostics only on first three quarters before fixing research recipes. Later four are chronological evaluation, not never-seen out-of-sample data. Strict 130 concept subset is an overlapping coverage sensitivity, not independent evidence.",
+  "entry": {
+    "gap": "Cancel original next-opening order if observed opening exceeds prior close by more than one signal-day ATR (normalized by price). No replacements.",
+    "extension": "Cancel if signal closing price exceeds signal MA17 by more than three signal-day ATR. No replacements. Diagnostic for opportunity cost of overextension.",
+    "confirm": "Exactly one waiting session: original target completed close strictly above its open and its previous close, valid completed bar, no observed confirmed risk. Then buy at following market session normal open, original signal-day ATR and weight. No further postponement. No replacements."
+  },
+  "exit": {
+    "fail": "If first completed close after execution is <= actual entry price, exit all next sellable open. Only first close. T+1 and opening execution constraints preserved.",
+    "trail": "Track highest completed close return relative to corporate-action-adjusted risk basis from actual entry. After >=1 signal ATR normalized gain, if close is >=1 signal ATR below peak, exit all next sellable open. Existing v4 signals and verified risk retain priority. No intraday peak or fill.",
+    "trail2": "Sensitivity only: same activation and giveback at two ATR; never select it based on evaluation outcomes."
+  },
+  "arms": [
+    {
+      "id": "v4",
+      "entry": "base",
+      "exit": "base"
+    },
+    {
+      "id": "gap",
+      "entry": "gap",
+      "exit": "base"
+    },
+    {
+      "id": "extension",
+      "entry": "extension",
+      "exit": "base"
+    },
+    {
+      "id": "confirm",
+      "entry": "confirm",
+      "exit": "base"
+    },
+    {
+      "id": "fail",
+      "entry": "base",
+      "exit": "fail"
+    },
+    {
+      "id": "trail",
+      "entry": "base",
+      "exit": "trail"
+    },
+    {
+      "id": "gap_fail_trail",
+      "entry": "gap",
+      "exit": "fail+trail"
+    },
+    {
+      "id": "confirm_trail",
+      "entry": "confirm",
+      "exit": "trail"
+    },
+    {
+      "id": "confirm_trail2_sensitivity",
+      "entry": "confirm",
+      "exit": "trail2",
+      "sensitivity_only": true
+    }
+  ],
+  "sizing": [
+    "original_v4",
+    "fixed10_robustness"
+  ],
+  "selection": "Three development folds only. Primary combined net P&L and max drawdown, then win rate; avoid recommending if later chronological mean return <=0, fewer than 2/4 profitable quarters, total eval closed <30, or fixed10/strict130 sensitivity contradicts. Keep all outcomes. No retraining of parameters. Thresholds chosen a priori as economically interpretable whole ATR units; no optimization grid.",
+  "execution": "Existing v4 shared cash max 5, 20% reserve, min lot, verified risk, explicit price limits, existing fees plus 0.1% slippage, T+1, no same-open sales proceeds. For independent windows only eligible signal/target inside window. Include end holdings at closing marks and report separate closed-trade win rate. No terminal liquidation.",
+  "validation": "Expanded audited historical concept proxy, strict historical concept subset, and actual archived formal recommendations as supplementary evidence where account inputs are complete. Public results exclude raw data or private ledger."
+}

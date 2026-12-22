@@ -1,0 +1,68 @@
+{
+  "gap": {
+    "both_closed": 141,
+    "baseline_losers": 106,
+    "baseline_winners": 35,
+    "losers_turned_winners": 0,
+    "winners_turned_losers": 0,
+    "mean_delta_pp": 0.000673988561435381,
+    "mean_delta_baseline_winners_pp": 0.00024663812415373713,
+    "mean_delta_baseline_losers_pp": 0.000815094837896301,
+    "baseline_closed_not_closed_in_arm": 62
+  },
+  "extension": {
+    "both_closed": 27,
+    "baseline_losers": 20,
+    "baseline_winners": 7,
+    "losers_turned_winners": 0,
+    "winners_turned_losers": 0,
+    "mean_delta_pp": 0.0012499704292385906,
+    "mean_delta_baseline_winners_pp": -0.00843555852111604,
+    "mean_delta_baseline_losers_pp": 0.0046399055618627115,
+    "baseline_closed_not_closed_in_arm": 176
+  },
+  "fail": {
+    "both_closed": 182,
+    "baseline_losers": 141,
+    "baseline_winners": 41,
+    "losers_turned_winners": 2,
+    "winners_turned_losers": 7,
+    "mean_delta_pp": 1.2897855609507214,
+    "mean_delta_baseline_winners_pp": -4.885925471122481,
+    "mean_delta_baseline_losers_pp": 3.0855596908443474,
+    "baseline_closed_not_closed_in_arm": 21
+  },
+  "trail": {
+    "both_closed": 176,
+    "baseline_losers": 134,
+    "baseline_winners": 42,
+    "losers_turned_winners": 23,
+    "winners_turned_losers": 6,
+    "mean_delta_pp": 1.3712613858579001,
+    "mean_delta_baseline_winners_pp": -5.3380321244123285,
+    "mean_delta_baseline_losers_pp": 3.4741742771366284,
+    "baseline_closed_not_closed_in_arm": 27
+  },
+  "confirm": {
+    "both_closed": 67,
+    "baseline_losers": 43,
+    "baseline_winners": 24,
+    "losers_turned_winners": 0,
+    "winners_turned_losers": 11,
+    "mean_delta_pp": -6.576831992308336,
+    "mean_delta_baseline_winners_pp": -15.216294555308643,
+    "mean_delta_baseline_losers_pp": -1.7548063757500258,
+    "baseline_closed_not_closed_in_arm": 136
+  },
+  "confirm_trail": {
+    "both_closed": 76,
+    "baseline_losers": 45,
+    "baseline_winners": 31,
+    "losers_turned_winners": 6,
+    "winners_turned_losers": 6,
+    "mean_delta_pp": -4.921890060606651,
+    "mean_delta_baseline_winners_pp": -13.660282988652765,
+    "mean_delta_baseline_losers_pp": 1.0978917342695615,
+    "baseline_closed_not_closed_in_arm": 127
+  }
+}

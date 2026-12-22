@@ -1,0 +1,16 @@
+{
+  "frozen_on": "2026-12-21",
+  "warmup_start": "2023-10-01",
+  "signal_start": "2023-12-18",
+  "concept_cutoff": "2026-04-24",
+  "train_months": 6,
+  "test_months": 3,
+  "full_test_quarters": ["2024-07-01", "2024-10-01", "2025-01-01", "2025-04-01", "2025-07-01", "2025-10-01", "2026-01-01"],
+  "initial_capital": 100000,
+  "models": ["v4", "fixed10", "v3"],
+  "selection": "exact public v0.4 entry screen and ranking, up >= half, two other strong peers, negative < 10%, front and original article combinations, prior selected proxy identities only; use third-party clean concept memberships as business relation proxy, no fabricated contemporaneous business/news verification",
+  "exclude_concepts": ["25一季报预增", "三季报预增", "MSCI概念", "创业板重组松绑", "回购增持再贷款", "壳资源", "注册制次新股", "北交所概念", "参股新三板", "转融券标的", "送转填权", "高送转", "独角兽概念"],
+  "price_policy": "unadjusted bars with verified price-band prior close; no fabricated suspension or corporate action; actual historical recommend timestamps unavailable so use stated signal-close proxy; warm-up before each window; fresh 100k at each train/test boundary; account incomplete if held rights or prices missing",
+  "purpose": "fixed strategy rolling performance check across previously unused older historical periods; training winner comparison only where all arms complete; no tuning v4 or adopting new rules from results",
+  "classification": "historical concept-membership and technical proxy, not fully verified article-entry strategy; independent forward recommendation validation separate"
+}

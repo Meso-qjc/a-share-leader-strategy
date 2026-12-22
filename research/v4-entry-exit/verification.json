@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-22",
+  "windows_complete": 270,
+  "baseline_windows_equal": 28,
+  "public_historical_windows_equal": 252,
+  "research_tests_passed": 7,
+  "strict_reference_intervals_sha256": "4a0c6a4ba1ba046dba70d061a0a141783ab4e80532477eb2114dba1afbc17be2",
+  "input_sha256": {
+    "market-arrays.npz": "bc5d8d6309edd13b13a228afe3b99c13383393b3227b6fb9016c9a559778f807",
+    "proxy-recommendations.json": "76b00f7cdd616760667b61b25e801e7ef8f2841eaa297f7c5a98fc3817a84138",
+    "rolling-summary.json": "00916f9462c4cc94cca979f03d1fb53c6f8e9f50e3ab8d16adf5f011c4d81918",
+    "strict-130-reference/proxy-recommendations.json": "2ba77b766d01cc81f6793f7da314d5dbd29f17e66bd0c65dae3cdb9f55682ad0",
+    "strict-130-reference/rolling-summary.json": "f7fc7c8625cb06d55cf87fb1bd7e7a122e4890a457ca5dd0ba49402ede8d17d1"
+  },
+  "report_sha256": "75604cb1f15dcedffa8be3b1556393203a1146b9cd7ae80b5b42a411ad7e97f1"
+}

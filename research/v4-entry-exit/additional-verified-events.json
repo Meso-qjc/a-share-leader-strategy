@@ -1,0 +1,138 @@
+{
+  "dividends": [
+    {
+      "date": "2025-06-06",
+      "code": "605099",
+      "cash_per_share": 0.64,
+      "price_adjustment": 0.64,
+      "sources": [
+        "https://static.cninfo.com.cn/finalpage/2025-04-28/1223347271.PDF#page=1",
+        "https://static.cninfo.com.cn/finalpage/2025-07-30/1224329539.PDF#page=1",
+        "https://emweb.securities.eastmoney.com/BonusFinancing/Index?code=SH605099&type=soft"
+      ]
+    }
+  ],
+  "halts": [
+    {
+      "date": "2025-03-24",
+      "code": "600590",
+      "prior_day": "2025-03-21",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-01-31/1224958632.PDF#page=2"
+    },
+    {
+      "date": "2025-03-25",
+      "code": "600590",
+      "prior_day": "2025-03-21",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-01-31/1224958632.PDF#page=2"
+    },
+    {
+      "date": "2025-03-26",
+      "code": "600590",
+      "prior_day": "2025-03-21",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-01-31/1224958632.PDF#page=2"
+    },
+    {
+      "date": "2025-03-27",
+      "code": "600590",
+      "prior_day": "2025-03-21",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-01-31/1224958632.PDF#page=2"
+    },
+    {
+      "date": "2025-03-28",
+      "code": "600590",
+      "prior_day": "2025-03-21",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-01-31/1224958632.PDF#page=2"
+    },
+    {
+      "date": "2025-03-31",
+      "code": "600590",
+      "prior_day": "2025-03-21",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-01-31/1224958632.PDF#page=2"
+    },
+    {
+      "date": "2025-04-01",
+      "code": "600590",
+      "prior_day": "2025-03-21",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-01-31/1224958632.PDF#page=2"
+    },
+    {
+      "date": "2025-04-02",
+      "code": "600590",
+      "prior_day": "2025-03-21",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-01-31/1224958632.PDF#page=2"
+    },
+    {
+      "date": "2025-04-03",
+      "code": "600590",
+      "prior_day": "2025-03-21",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-01-31/1224958632.PDF#page=2"
+    },
+    {
+      "date": "2025-04-07",
+      "code": "600590",
+      "prior_day": "2025-03-21",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-01-31/1224958632.PDF#page=2"
+    },
+    {
+      "date": "2025-09-15",
+      "code": "002968",
+      "prior_day": "2025-09-12",
+      "source": "https://static.cninfo.com.cn/finalpage/2025-09-29/1224686727.PDF#page=1"
+    },
+    {
+      "date": "2025-09-16",
+      "code": "002968",
+      "prior_day": "2025-09-12",
+      "source": "https://static.cninfo.com.cn/finalpage/2025-09-29/1224686727.PDF#page=1"
+    },
+    {
+      "date": "2025-09-17",
+      "code": "002968",
+      "prior_day": "2025-09-12",
+      "source": "https://static.cninfo.com.cn/finalpage/2025-09-29/1224686727.PDF#page=1"
+    },
+    {
+      "date": "2025-09-18",
+      "code": "002968",
+      "prior_day": "2025-09-12",
+      "source": "https://static.cninfo.com.cn/finalpage/2025-09-29/1224686727.PDF#page=1"
+    },
+    {
+      "date": "2025-09-19",
+      "code": "002968",
+      "prior_day": "2025-09-12",
+      "source": "https://static.cninfo.com.cn/finalpage/2025-09-29/1224686727.PDF#page=1"
+    },
+    {
+      "date": "2025-09-22",
+      "code": "002968",
+      "prior_day": "2025-09-12",
+      "source": "https://static.cninfo.com.cn/finalpage/2025-09-29/1224686727.PDF#page=1"
+    },
+    {
+      "date": "2025-09-23",
+      "code": "002968",
+      "prior_day": "2025-09-12",
+      "source": "https://static.cninfo.com.cn/finalpage/2025-09-29/1224686727.PDF#page=1"
+    },
+    {
+      "date": "2025-09-24",
+      "code": "002968",
+      "prior_day": "2025-09-12",
+      "source": "https://static.cninfo.com.cn/finalpage/2025-09-29/1224686727.PDF#page=1"
+    },
+    {
+      "date": "2025-09-25",
+      "code": "002968",
+      "prior_day": "2025-09-12",
+      "source": "https://static.cninfo.com.cn/finalpage/2025-09-29/1224686727.PDF#page=1"
+    },
+    {
+      "date": "2025-09-26",
+      "code": "002968",
+      "prior_day": "2025-09-12",
+      "source": "https://static.cninfo.com.cn/finalpage/2025-09-29/1224686727.PDF#page=1"
+    }
+  ],
+  "risk_events": []
+}

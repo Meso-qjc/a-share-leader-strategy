@@ -1,0 +1,70 @@
+{
+  "dividends": [
+    {
+      "date": "2024-05-14",
+      "code": "603967",
+      "cash_per_share": 0.5,
+      "price_adjustment": 0.5,
+      "source": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=603967"
+    },
+    {
+      "date": "2024-09-04",
+      "code": "300562",
+      "cash_per_share": 0.13,
+      "price_adjustment": 0.1294742,
+      "source": "https://static.cninfo.com.cn/finalpage/2024-08-28/1221003869.PDF"
+    },
+    {
+      "date": "2025-06-19",
+      "code": "002565",
+      "cash_per_share": 0.04,
+      "price_adjustment": 0.0389184,
+      "source": "https://static.cninfo.com.cn/finalpage/2025-06-12/1223847318.PDF"
+    },
+    {
+      "date": "2025-07-16",
+      "code": "600475",
+      "cash_per_share": 0.35,
+      "price_adjustment": 0.3463,
+      "source": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2025-07-10/600475_20250710_QILZ.pdf"
+    },
+    {
+      "date": "2025-08-08",
+      "code": "600895",
+      "cash_per_share": 0.148,
+      "price_adjustment": 0.148,
+      "source": "https://static.cninfo.com.cn/finalpage/2025-08-01/1224353966.PDF"
+    },
+    {
+      "date": "2025-10-17",
+      "code": "600895",
+      "cash_per_share": 0.072,
+      "price_adjustment": 0.072,
+      "source": "https://stockmc.xueqiu.com/202510/600895_20251013_1RFH.pdf"
+    }
+  ],
+  "halts": [
+    {
+      "date": "2024-10-31",
+      "code": "600225",
+      "prior_day": "2024-10-30",
+      "source": "https://static.cninfo.com.cn/finalpage/2024-10-31/1221576606.PDF"
+    }
+  ],
+  "risk_events": [
+    {
+      "signal_date": "2024-10-30",
+      "execution_day": "2024-10-31",
+      "codes": [
+        "600225"
+      ],
+      "detail": "已公告涉嫌重大违法强制退市，次日全天停牌、11月1日实施退市风险警示",
+      "sources": [
+        "https://static.cninfo.com.cn/finalpage/2024-10-31/1221576606.PDF",
+        "https://www.stcn.com/article/detail/1389759.html"
+      ]
+    }
+  ],
+  "tax_source": "https://m.mof.gov.cn/zcjd/201509/t20150909_1455696.htm",
+  "scope": "first-pass replay exceptions only; no systematic historical risk-announcement review"
+}

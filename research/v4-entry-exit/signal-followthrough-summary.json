@@ -1,0 +1,159 @@
+{
+  "normally_openable_signals": 556,
+  "missing_or_blocked": {
+    "blocked_open": 58,
+    "not_tradable_open": 1
+  },
+  "horizons": {
+    "all": {
+      "1": {
+        "count": 556,
+        "positive": 276,
+        "positive_pct": 49.64028776978417,
+        "mean_pct": -0.04143992047049243,
+        "median_pct": -0.05915409642117675
+      },
+      "3": {
+        "count": 555,
+        "positive": 232,
+        "positive_pct": 41.8018018018018,
+        "mean_pct": -1.4750629496893801,
+        "median_pct": -2.9837251356238714
+      },
+      "5": {
+        "count": 553,
+        "positive": 199,
+        "positive_pct": 35.98553345388788,
+        "mean_pct": -2.2651082285623376,
+        "median_pct": -4.729729729729737
+      },
+      "10": {
+        "count": 553,
+        "positive": 171,
+        "positive_pct": 30.922242314647377,
+        "mean_pct": -4.409580178993584,
+        "median_pct": -8.223429014740113
+      }
+    },
+    "gap_le_1ATR": {
+      "1": {
+        "count": 433,
+        "positive": 203,
+        "positive_pct": 46.88221709006928,
+        "mean_pct": 0.1992564179957706,
+        "median_pct": -0.38422131147540783
+      },
+      "3": {
+        "count": 432,
+        "positive": 173,
+        "positive_pct": 40.0462962962963,
+        "mean_pct": -1.5593381429531399,
+        "median_pct": -3.329085995436931
+      },
+      "5": {
+        "count": 431,
+        "positive": 150,
+        "positive_pct": 34.80278422273782,
+        "mean_pct": -2.0434523892374745,
+        "median_pct": -4.633833973687274
+      },
+      "10": {
+        "count": 430,
+        "positive": 132,
+        "positive_pct": 30.697674418604652,
+        "mean_pct": -4.120513040595318,
+        "median_pct": -7.352626625927816
+      }
+    },
+    "gap_gt_1ATR": {
+      "1": {
+        "count": 123,
+        "positive": 73,
+        "positive_pct": 59.34959349593496,
+        "mean_pct": -0.8887693071037599,
+        "median_pct": 1.162340178225496
+      },
+      "3": {
+        "count": 123,
+        "positive": 59,
+        "positive_pct": 47.96747967479675,
+        "mean_pct": -1.179072027006907,
+        "median_pct": -0.9991673605328821
+      },
+      "5": {
+        "count": 122,
+        "positive": 49,
+        "positive_pct": 40.16393442622951,
+        "mean_pct": -3.048171070767386,
+        "median_pct": -5.297984283330642
+      },
+      "10": {
+        "count": 123,
+        "positive": 39,
+        "positive_pct": 31.70731707317073,
+        "mean_pct": -5.420140093719226,
+        "median_pct": -12.647861692447682
+      }
+    },
+    "extension_le_3ATR": {
+      "1": {
+        "count": 89,
+        "positive": 41,
+        "positive_pct": 46.06741573033708,
+        "mean_pct": 0.07881847271471941,
+        "median_pct": -0.865051903114189
+      },
+      "3": {
+        "count": 89,
+        "positive": 31,
+        "positive_pct": 34.831460674157306,
+        "mean_pct": -1.9889827317976672,
+        "median_pct": -4.6975546975546845
+      },
+      "5": {
+        "count": 89,
+        "positive": 32,
+        "positive_pct": 35.95505617977528,
+        "mean_pct": -1.2606227409703972,
+        "median_pct": -3.6710719530102742
+      },
+      "10": {
+        "count": 89,
+        "positive": 30,
+        "positive_pct": 33.70786516853933,
+        "mean_pct": -3.433405998448798,
+        "median_pct": -6.347116144324461
+      }
+    },
+    "extension_gt_3ATR": {
+      "1": {
+        "count": 467,
+        "positive": 235,
+        "positive_pct": 50.32119914346895,
+        "mean_pct": -0.06435854358287756,
+        "median_pct": 0.08561643835616195
+      },
+      "3": {
+        "count": 466,
+        "positive": 201,
+        "positive_pct": 43.13304721030043,
+        "mean_pct": -1.3769108882996,
+        "median_pct": -2.765476796026439
+      },
+      "5": {
+        "count": 464,
+        "positive": 167,
+        "positive_pct": 35.991379310344826,
+        "mean_pct": -2.457778936311654,
+        "median_pct": -5.2645817117627995
+      },
+      "10": {
+        "count": 464,
+        "positive": 141,
+        "positive_pct": 30.387931034482758,
+        "mean_pct": -4.596820485175665,
+        "median_pct": -8.906706616752524
+      }
+    }
+  }
+}

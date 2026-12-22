@@ -1,0 +1,93 @@
+{
+  "frozen_at": "2026-12-22T11:27:29.272259+08:00",
+  "design": "Economic hypotheses specified before candidate rescan and result comparison. Previous historical baseline and entry/exit research aggregates already seen. No tuning on these quarters; later dates are chronological robustness, not genuinely unseen out-of-sample.",
+  "development": [
+    "2024-07-01",
+    "2024-10-01",
+    "2025-01-01"
+  ],
+  "short_tail": [
+    "2026-04-01",
+    "2026-04-24"
+  ],
+  "quality_factors": {
+    "theme": "Current theme passes original screen. At least one of the preceding two actual market sessions in the same complete concept also has majority rising, at least three strong members, severe negative fraction below 10%. Unknown evidence stays unknown unless the other day establishes the condition. No same-day news requirement.",
+    "volume": "Before the signal day, the preceding five completed stock sessions have up-day volume greater than down-day volume (close vs previous adjusted close). On the signal day closing price is in the top quarter of its high-low range. Existing article shapes, opening, and risk still required.",
+    "leader": "Current same-limit-group front and present as same-group front in at least one of previous two market sessions of the same theme when the original full support and daily history gate passed. This stricter experiment excludes historical-only pullbacks; baseline retains them. Missing prior complete evidence remains unknown.",
+    "joint": "Require any two of the three interpretable conditions. For each stock choose a qualifying pool by rule priority, limit group, count of true conditions, streak, 20-day return and deterministic baseline order. Rank original qualified stocks once before opening; at most two, no replacements after blocked opening. Do not select outside original gate."
+  },
+  "prior_identity": "Use the historical baseline original screen's earlier selected identities for every arm, not later selected positions or future stock identity. This is a dated historical proxy and avoids post-hoc recognition.",
+  "exit": {
+    "base": "Existing v4 MA17 two closes, initial 2ATR stop, strictly over +30% full exit; known risk priority.",
+    "partial25": "One partial sale of 25% of legal available shares after completed close reaches one board limit gain (+10% or +20% from entry). Next normal sellable open only. After actual partial sale, tail exits on MA17 two closes, initial 2ATR stop, verified risk or 2 signal-ATR pullback from highest completed close since entry (normalized to rights-adjusted basis). No fixed +30% cap for the tail. If partial lot is not feasible, the original +30% full exit applies. Full stop has priority; partial blocked order remains pending until executable or full exit supersedes.",
+    "partial50": "Identical, 50% first sale, sensitivity only. At most two sale transactions; one partial, one full."
+  },
+  "arms": [
+    {
+      "id": "v4",
+      "selector": "baseline",
+      "exit": "base"
+    },
+    {
+      "id": "gap_reference",
+      "selector": "baseline",
+      "exit": "base",
+      "gap": true
+    },
+    {
+      "id": "theme",
+      "selector": "theme",
+      "exit": "base"
+    },
+    {
+      "id": "volume",
+      "selector": "volume",
+      "exit": "base"
+    },
+    {
+      "id": "leader",
+      "selector": "leader",
+      "exit": "base"
+    },
+    {
+      "id": "quality",
+      "selector": "quality",
+      "exit": "base"
+    },
+    {
+      "id": "quality_gap",
+      "selector": "quality",
+      "exit": "base",
+      "gap": true
+    },
+    {
+      "id": "partial25",
+      "selector": "baseline",
+      "exit": "partial25"
+    },
+    {
+      "id": "quality_partial25",
+      "selector": "quality",
+      "exit": "partial25"
+    },
+    {
+      "id": "quality_partial50_sensitivity",
+      "selector": "quality",
+      "exit": "partial50",
+      "sensitivity_only": true
+    }
+  ],
+  "sizing": [
+    "original_v4",
+    "fixed10"
+  ],
+  "execution": "Same historical opening proxy, exact price bands, T+1, no same-open proceeds, original fees, 0.1% slippage, 5 positions, 20% reserve, actual legal quantity. No future OHLC entry use other than data completeness. No terminal liquidation. Each window starts at 100000 cash, last holdings marked at completed close.",
+  "adoption_criteria": "Compare per-portfolio average return, positive quarters, wins/closed, drawdown, exposure, payoff, matched signal fixed-horizon marks and coverage. No selection by later four-quarter ranking; require positive later mean, >=2 of 4 profitable quarters, >=30 closed trades, no opposing strict/fixed10 evidence, and eventual genuinely independent formal forward verification. Short April window and archived real signals are supplementary.",
+  "evaluation": [
+    "2025-04-01",
+    "2025-07-01",
+    "2025-10-01",
+    "2026-01-01"
+  ],
+  "spec_correction": "Renamed duplicate JSON evaluation text key to adoption_criteria before first successful replay; original seven frozen fold dates and decision criteria unchanged."
+}

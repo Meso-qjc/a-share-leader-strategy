@@ -1,0 +1,20 @@
+{
+  "dividends": [
+    {
+      "date": "2025-07-11",
+      "code": "600967",
+      "cash_per_share": 0.07,
+      "price_adjustment": 0.07,
+      "source": "https://static.cninfo.com.cn/finalpage/2025-07-03/1224067711.PDF"
+    },
+    {
+      "date": "2025-07-24",
+      "code": "600620",
+      "cash_per_share": 0.015,
+      "price_adjustment": 0.015,
+      "source": "https://paper.cnstock.com/html/2025-07/18/content_2095688.htm"
+    }
+  ],
+  "halts": [],
+  "risk_events": []
+}

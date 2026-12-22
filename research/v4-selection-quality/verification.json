@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-22",
+  "history_windows_complete": 320,
+  "formal_windows_complete": 40,
+  "prior_baseline_and_gap_windows_equal": 56,
+  "public_history_windows_equal": 320,
+  "research_tests_passed": 7,
+  "baseline_signals_matched": {
+    "expanded": 795,
+    "strict130": 554
+  },
+  "input_sha256": {
+    "expanded": "eba112ada1cbcad196685cc064b88f2244a93b2c7a316794766c8e38031b1aac",
+    "strict130": "8507a9245ca8d849e58c8a4e2274ddeccac6f5342ccd6aa64c24d4f4200bd76e"
+  },
+  "previous_result_sha256": "05d5cbb5ef241113a5efc1adc64d7ef081a3d1c6701cc24c3310e4f7ffcebdd9",
+  "report_sha256": "9592f2a4797a519e5b723dfb8af676c10d7bc6f6ef1c0ecf24a3388339a92881"
+}

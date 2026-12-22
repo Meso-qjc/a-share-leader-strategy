@@ -1,0 +1,36 @@
+{
+  "expanded": {
+    "baseline_matches_archived": true,
+    "original_signals": 795,
+    "candidate_pool_records": 4139,
+    "recommendation_counts": {
+      "baseline": 795,
+      "theme": 690,
+      "volume": 722,
+      "leader": 543,
+      "quality": 652
+    },
+    "unknown_factor_records": {
+      "theme": 50,
+      "volume": 8,
+      "leader": 84
+    }
+  },
+  "strict130": {
+    "baseline_matches_archived": true,
+    "original_signals": 554,
+    "candidate_pool_records": 1299,
+    "recommendation_counts": {
+      "baseline": 554,
+      "theme": 434,
+      "volume": 448,
+      "leader": 293,
+      "quality": 372
+    },
+    "unknown_factor_records": {
+      "theme": 13,
+      "volume": 2,
+      "leader": 21
+    }
+  }
+}

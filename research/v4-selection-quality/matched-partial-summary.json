@@ -1,0 +1,46 @@
+{
+  "expanded": {
+    "quality_partial25": {
+      "matched": 154,
+      "prior_wins": 35,
+      "prior_losses": 119,
+      "prior_winners_now_losing": 0,
+      "prior_losers_now_winning": 12,
+      "mean_delta_pp": -0.0480548101748992,
+      "mean_delta_winner_pp": -6.698195483206635,
+      "mean_delta_loser_pp": 1.907868917187376
+    },
+    "quality_partial50_sensitivity": {
+      "matched": 143,
+      "prior_wins": 33,
+      "prior_losses": 110,
+      "prior_winners_now_losing": 0,
+      "prior_losers_now_winning": 19,
+      "mean_delta_pp": 0.17291543332204393,
+      "mean_delta_winner_pp": -9.073586335319922,
+      "mean_delta_loser_pp": 2.9468659639146337
+    }
+  },
+  "strict130": {
+    "quality_partial25": {
+      "matched": 136,
+      "prior_wins": 22,
+      "prior_losses": 114,
+      "prior_winners_now_losing": 0,
+      "prior_losers_now_winning": 16,
+      "mean_delta_pp": 0.9236928417840526,
+      "mean_delta_winner_pp": -6.890147289485031,
+      "mean_delta_loser_pp": 2.4316269022044024
+    },
+    "quality_partial50_sensitivity": {
+      "matched": 136,
+      "prior_wins": 22,
+      "prior_losses": 114,
+      "prior_winners_now_losing": 0,
+      "prior_losers_now_winning": 22,
+      "mean_delta_pp": 1.731954564081985,
+      "mean_delta_winner_pp": -7.790770822234548,
+      "mean_delta_loser_pp": 3.569673498283421
+    }
+  }
+}
